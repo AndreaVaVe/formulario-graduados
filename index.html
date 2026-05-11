@@ -1,0 +1,411 @@
+<form
+  action="https://docs.google.com/forms/d/e/1FAIpQLSfttQuBNRRlZGtzcn6WVFu0rAAqlQm86CdxZmEproThOkaLiA/formResponse"
+  method="POST"
+  target="hidden_iframe"
+  onsubmit="mostrarMensaje()">
+
+<style>
+  .form-wrap {
+    max-width: 620px;
+    margin: 1.5rem auto;
+    font-size: 15px;
+  }
+
+  .form-header {
+    background: #1A3A5C;
+    border-radius: 12px 12px 0 0;
+    padding: 1.5rem 1.75rem;
+    text-align: center;
+  }
+
+  .form-header h1 {
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 4px;
+    text-align: center;
+  }
+
+  .form-header p {
+    color: #90BBD9;
+    font-size: 13px;
+    margin: 0;
+    text-align: center;
+  }
+
+  .form-body {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-top: none;
+    border-radius: 0 0 12px 12px;
+    padding: 1.5rem 1.75rem;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #666;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin: 1.5rem 0 0.75rem;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .field {
+    margin-bottom: 1rem;
+  }
+
+  .field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 8px;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+  }
+
+  .field textarea {
+    resize: vertical;
+    min-height: 72px;
+  }
+
+  .row2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .radio-group,
+  .check-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 8px;
+  }
+
+  .radio-group label,
+  .check-group label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+  }
+
+  .radio-group input[type="radio"],
+  .check-group input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    flex-shrink: 0;
+    accent-color: #2E75B6;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #2E75B6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 12px;
+  }
+
+  .submit-btn:hover {
+    background: #185FA5;
+  }
+
+  .badge {
+    font-size: 11px;
+    color: #2E75B6;
+    font-weight: 500;
+  }
+
+  #mensaje-enviado {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background: #E8F5E9;
+    color: #2E7D32;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  @media (max-width: 640px) {
+    .row2 {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<div class="form-wrap">
+
+  <div class="form-header">
+    <h1>FORMULARIO DE GRADUADOS</h1>
+    <p>
+      Gabinete de Vinculación de Graduados<br>
+      Ingeniería en Informática · UCSE-DASS · 2026
+    </p>
+  </div>
+
+  <div class="form-body">
+
+    <div class="section-label">1. Datos personales</div>
+
+<div class="row2">
+  <div class="field">
+    <label>Nombre *</label>
+
+    <input
+      type="text"
+      name="entry.4828832"
+      placeholder="Ej: María"
+      required
+      minlength="3"
+      maxlength="40">
+  </div>
+
+  <div class="field">
+    <label>Apellido *</label>
+
+    <input
+      type="text"
+      name="entry.2146454738"
+      placeholder="Ej: González"
+      required
+      minlength="3"
+      maxlength="40">
+  </div>
+</div>
+
+<div class="row2">
+
+  <div class="field">
+    <label>DNI *</label>
+
+    <input
+      type="number"
+      name="entry.1438334250"
+      placeholder="Ej: 35123456"
+      min="1000000"
+      max="99999999"
+      required>
+  </div>
+
+  <div class="field">
+    <label>Correo electrónico *</label>
+
+    <input
+      type="email"
+      name="entry.496699844"
+      placeholder="tucorreo@mail.com"
+      required>
+  </div>
+
+</div>
+
+<div class="row2">
+
+  <div class="field">
+    <label>Teléfono / WhatsApp</label>
+
+    <input
+      type="tel"
+      name="entry.1705190496"
+      pattern="[0-9 ]{6,20}"
+      placeholder="Ej: 388 4123456">
+  </div>
+
+  <div class="field">
+    <label>Ciudad de residencia actual *</label>
+
+    <input
+      type="text"
+      name="entry.900620622"
+      placeholder="Ej: San Salvador de Jujuy"
+      required
+      minlength="3">
+  </div>
+
+</div>
+
+<div class="row2">
+
+  <div class="field">
+    <label>Provincia / País</label>
+
+    <input
+      type="text"
+      name="entry.1936100883"
+      placeholder="Ej: Jujuy, Argentina">
+  </div>
+
+  <div class="field">
+    <label>Perfil de LinkedIn</label>
+
+    <input
+      type="url"
+      name="entry.1217190601"
+      placeholder="https://linkedin.com/in/tu-perfil">
+  </div>
+
+</div>
+
+    <div class="section-label">2. Datos académicos</div>
+
+    <div class="row2">
+      <div class="field">
+        <label>Año de egreso *</label>
+        <input
+  	type="number"
+  	name="entry.1781743535"
+  	min="1995"
+  	max="2025"
+  	placeholder="Ej: 2018"
+  	required>
+      </div>
+
+      <div class="field">
+        <label>Título obtenido *</label>
+        <select name="entry.1475256922" required>
+          <option value="">Seleccioná una opción</option>
+          <option value="Ingeniero en Informática">  Ingeniero en Informática</option>
+          <option>Ingeniero en Computación</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>¿Realizaste estudios de posgrado?</label>
+
+      <div class="radio-group">
+        <label><input type="radio" name="entry.2107348471" value="No"> No</label>
+        <label><input type="radio" name="entry.2107348471" value="Curso / diplomatura"> Curso / diplomatura</label>
+        <label><input type="radio" name="entry.2107348471" value="Especialización"> Especialización</label>
+        <label><input type="radio" name="entry.2107348471" value="Maestría / Doctorado"> Maestría / Doctorado</label>
+        <label><input type="radio" name="entry.2107348471" value="Actualmente cursando"> Actualmente cursando</label>
+      </div>
+    </div>
+
+    <div class="section-label">3. Situación laboral actual</div>
+
+    <div class="field">
+      <label>¿Cuál es tu situación laboral actual?<span class="badge"> Podés elegir más de una</span></label>
+ 
+      <div class="check-group">
+        <label><input type="checkbox" name="entry.1400946592" value="En relación de dependencia"> En relación de dependencia</label>
+        <label><input type="checkbox" name="entry.1400946592" value="Trabajo independiente / freelance"> Trabajo independiente / freelance</label>
+        <label><input type="checkbox" name="entry.1400946592" value="Emprendimiento propio"> Emprendimiento propio</label>
+        <label><input type="checkbox" name="entry.1400946592" value="En búsqueda de empleo"> En búsqueda de empleo</label>
+        <label><input type="checkbox" name="entry.1400946592" value="Otra situación"> Otra situación</label>
+      </div>
+    </div>
+
+    <div class="row2">
+      <div class="field">
+        <label>Sector en el que trabajás</label>
+
+        <select name="entry.326046879">
+          <option value="">Seleccioná una opción</option>
+          <option>Tecnología / Software</option>
+          <option>Educación</option>
+          <option>Sector público / Gobierno</option>
+          <option>Salud</option>
+          <option>Finanzas</option>
+          <option>Comercio</option>
+          <option>Industria</option>
+          <option>Telecomunicaciones</option>
+          <option>Otros</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>¿Tu trabajo es afín a la carrera?</label>
+
+        <select name="entry.2026571790">
+          <option value="">Seleccioná una opción</option>
+          <option>Sí, totalmente</option>
+          <option>Parcialmente</option>
+          <option>No, trabajo en otra área</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Área o rol principal</label>
+      <input type="text" name="entry.273371494" placeholder="Ej: Desarrollo backend" maxlength="80">
+    </div>
+
+    <div class="section-label">4. Participación en el gabinete</div>
+
+    <div class="field">
+      <label>¿Qué actividades te interesaría que organice el gabinete? <span class="badge">Podés elegir más de una</span></label>
+
+      <div class="check-group">
+        <label><input type="checkbox" name="entry.557791490" value="Charlas y encuentros con egresados"> Charlas y encuentros con egresados</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Talleres de actualización tecnológica"> Talleres de actualización tecnológica</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Bolsa de trabajo / ofertas laborales"> Bolsa de trabajo / ofertas laborales</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Programa de mentoring para estudiantes"> Programa de mentoring para estudiantes</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Networking con empresas del sector"> Networking con empresas del sector</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Actividades de investigación y desarrollo"> Actividades de investigación y desarrollo</label>
+
+        <label><input type="checkbox" name="entry.557791490" value="Capacitaciones de posgrado"> Capacitaciones de posgrado</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>¿Estarías dispuesto/a a participar activamente?</label>
+
+      <div class="radio-group">
+        <label><input type="radio" name="entry.1855649513" value="Sí, me gustaría participar"> Sí, me gustaría participar</label>
+
+        <label><input type="radio" name="entry.1855649513" value="Puede ser, depende de la actividad"> Puede ser, depende de la actividad</label>
+
+        <label><input type="radio" name="entry.1855649513" value="Por ahora no, pero quiero mantenerme informado/a"> Por ahora no, pero quiero mantenerme informado/a</label>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Comentarios</label>
+
+      <textarea name="entry.1117677621" placeholder="¿Hay algo que quieras contarnos o sugerir?" maxlength="500"></textarea>
+    </div>
+
+    <button type="submit" class="submit-btn">
+      Enviar formulario
+    </button>
+
+    <div id="mensaje-enviado">
+      ✅ Formulario enviado correctamente.
+    </div>
+
+  </div>
+</div>
+
+<iframe name="hidden_iframe" style="display:none;"></iframe>
+
+<script>
+function mostrarMensaje() {
+  setTimeout(function () {
+    document.getElementById("mensaje-enviado").style.display = "block";
+  }, 800);
+}
+</script>
+
+</form>
